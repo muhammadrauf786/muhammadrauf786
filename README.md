@@ -57,8 +57,9 @@ Chatbot APIs and webhook tooling built on Laravel, plus full-stack web applicati
 
 ## 📊 GitHub Analytics
 
-![Muhammad Rauf's GitHub stats](https://github-readme-stats.vercel.app/api?username=muhammadrauf786&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadrauf786&layout=compact&theme=radical)
+![Muhammad Rauf's GitHub profile details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=muhammadrauf786&theme=radical)
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=muhammadrauf786&theme=radical)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=muhammadrauf786&theme=radical)
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=muhammadrauf786&theme=radical)
 
 ## 🎯 Engineering Philosophy
