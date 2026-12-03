@@ -1,4 +1,4 @@
-![Ai Horizon — Discover useful AI tools, practical AI solutions & AI-powered automation](ai-horizon-cover.webp)
+<img src="ai-horizon-banner.webp" width="100%" alt="Ai Horizon — Discover useful AI tools, practical AI solutions & AI-powered automation">
 
 # 👋 Muhammad Rauf
 
