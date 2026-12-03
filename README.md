@@ -1,3 +1,5 @@
+![Ai Horizon — Discover useful AI tools, practical AI solutions & AI-powered automation](ai-horizon-cover.webp)
+
 # 👋 Muhammad Rauf
 
 ### Senior Full-Stack Developer • AI Automation Consultant • LLM Pipelines
