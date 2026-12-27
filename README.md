@@ -33,6 +33,10 @@ Website: [muhammadrauf.com](https://muhammadrauf.com)
 - LLM pipelines and AI agents for real business workflows.
 - AI powered lead generation and content automation.
 
+## GitHub Achievements
+
+View my earned GitHub achievements here: [muhammadrauf786 achievements](https://github.com/muhammadrauf786?tab=achievements).
+
 ## Contact
 
 Open for freelance and consulting projects. Contact through [muhammadrauf.com](https://muhammadrauf.com) or here on GitHub: [@muhammadrauf786](https://github.com/muhammadrauf786).
