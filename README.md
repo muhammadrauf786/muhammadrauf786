@@ -4,7 +4,7 @@ Senior Full Stack and AI Automation Consultant. Python, Laravel, React and LLM p
 
 I build AI powered tools, automation systems and full stack applications that turn repetitive manual work into reliable software. Independent consultant, open to new projects.
 
-Website: [muhammadrauf.com](https://muhammadrauf.com)
+Website: [muhammadrauf.com/ai-solutions](https://muhammadrauf.com/ai-solutions/)
 
 ## What I Build
 
