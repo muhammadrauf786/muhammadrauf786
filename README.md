@@ -26,16 +26,12 @@ Website: [muhammadrauf.com/ai-solutions](https://muhammadrauf.com/ai-solutions/)
 - [AI-Gmail-Auto-Drafter](https://github.com/muhammadrauf786/AI-Gmail-Auto-Drafter): AI tool that drafts Gmail replies.
 - [Smart-Competitor-Price-Monitor](https://github.com/muhammadrauf786/Smart-Competitor-Price-Monitor): competitor price tracking in Python.
 - [AI-Regex-Tester-UI](https://github.com/muhammadrauf786/AI-Regex-Tester-UI): AI assisted regex testing interface.
-- [youtube-video-downloader](https://github.com/muhammadrauf786/youtube-video-downloader): Python script to download YouTube videos in high quality.
+- [wordpress-404-redirect-plugin](https://github.com/muhammadrauf786/wordpress-404-redirect-plugin): WordPress plugin that permanently redirects every 404 to the homepage.
 
 ## Currently Exploring
 
 - LLM pipelines and AI agents for real business workflows.
 - AI powered lead generation and content automation.
-
-## GitHub Achievements
-
-View my earned GitHub achievements here: [muhammadrauf786 achievements](https://github.com/muhammadrauf786?tab=achievements).
 
 ## Contact
 
