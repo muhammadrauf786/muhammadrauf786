@@ -183,8 +183,6 @@ Contributor to **25 external open source repositories** through merged pull requ
 
 ## 📊 GitHub Analytics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=muhammadrauf786&show_icons=true&theme=transparent&hide_border=true&rank_icon=github)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadrauf786&layout=compact&theme=transparent&hide_border=true)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=muhammadrauf786&theme=transparent&hide_border=true)
 
