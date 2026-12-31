@@ -151,22 +151,6 @@ My work sits at the intersection of **software engineering, AI automation, WordP
 
 ---
 
-## 📈 GitHub Promotion
-
-**Repository presentation and campaign support that help real developers discover your project.**
-
-**Capabilities:**
-- Repository presentation
-- Project launch support
-- README and documentation improvement
-- Campaign setup and reporting
-
-**Technology:** GitHub • Open Source • Developer Outreach
-
-🔗 **[View GitHub Promotion →](https://muhammadrauf.com/github-promotion/)**
-
----
-
 ## 🧠 Open Source Proof
 
 Contributor to **25 external open source repositories** through merged pull requests, across Python, JavaScript, TypeScript, Rust, and Dart projects.
@@ -224,7 +208,6 @@ Based in Pakistan, working with clients in US, UK, and EU time zones. Replies wi
 [![Website](https://img.shields.io/badge/Website-Visit-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://muhammadrauf.com/)
 [![AI Solutions](https://img.shields.io/badge/AI%20Solutions-View-6E40C9?style=for-the-badge)](https://muhammadrauf.com/ai-solutions/)
 [![WordPress Services](https://img.shields.io/badge/WordPress%20Services-View-21759B?style=for-the-badge&logo=wordpress&logoColor=white)](https://muhammadrauf.com/wordpress-services/)
-[![GitHub Promotion](https://img.shields.io/badge/GitHub%20Promotion-View-181717?style=for-the-badge&logo=github&logoColor=white)](https://muhammadrauf.com/github-promotion/)
 
 ---
 
